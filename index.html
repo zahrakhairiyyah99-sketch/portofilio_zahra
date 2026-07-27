@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Zahratul Khoiriah</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <!-- Logo portofolio -->
+            <div class="logo-text">
+                <i class="fas fa-code"></i> Portofolio Saya
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#nama" class="active" onclick="setActive(this)"><i class="fas fa-user"></i> Nama</a></li>
+                <li><a href="#profil" onclick="setActive(this)"><i class="fas fa-id-card"></i> Profil</a></li>
+                <li><a href="#tentang" onclick="setActive(this)"><i class="fas fa-info-circle"></i> Tentang Saya</a></li>
+                <li><a href="#pendidikan" onclick="setActive(this)"><i class="fas fa-graduation-cap"></i> Pendidikan</a></li>
+                <li><a href="#kontak" onclick="setActive(this)"><i class="fas fa-address-book"></i> Kontak</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="main-container">
+        
+        <!-- Nama -->
+        <section class="section-card" id="nama">
+            <h3 class="section-heading"><i class="fas fa-signature"></i> Nama Lengkap</h3>
+            <div class="nama-content">
+                <span class="nama-value">Zahratul Khoiriah</span>
+            </div>
+        </section>
+
+        <!--Profil -->
+        <section class="section-card" id="profil">
+            <h3 class="section-heading"><i class="fas fa-user-circle"></i> Profil & Biodata</h3>
+            <div class="profile-content-detailed">
+                <div class="profile-avatar-box">
+                    <img src="zahra.jpeg" alt="Zahratul Khoiriah" class="profile-img">
+                </div>
+                <div class="profile-info-table">
+                    <div class="info-row">
+                        <span class="info-label">Nama Lengkap</span>
+                        <span class="info-value">Zahratul Khoiriah</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Program Studi</span>
+                        <span class="info-value">Teknologi Rekayasa Perangkat Lunak</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Jenjang / Kampus</span>
+                        <span class="info-value">D4 Politeknik Jambi</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Asal Daerah</span>
+                        <span class="info-value">Batang Asai, Sarolangun</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Hobi</span>
+                        <span class="info-value">Bermain Volly</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tentang Saya -->
+        <section class="section-card" id="tentang">
+            <h3 class="section-heading"><i class="fas fa-address-card"></i> Tentang Saya</h3>
+            <p class="text-isi">
+                "Hai, saya Zahratul Khoiriah Saat ini sedang menempuh kuliah di jurusan Teknologi Rekayasa Perangkat Lunak. Saya Berasal Dari Batang Asai Sarolangun, Saya Alumni Dari Madrasah Aliyah Padang Jering. Saya Hobi Bermain Volly."
+            </p>
+        </section>
+
+        <!-- Pendidikan -->
+        <section class="section-card" id="pendidikan">
+            <h3 class="section-heading"><i class="fas fa-university"></i> Pendidikan</h3>
+            <ul class="custom-list">
+                <li><span><i class="fas fa-school"></i> Sekolah Dasar</span> <strong>SD Negeri 150/VII Bukit Sulah</strong></li>
+                <li><span><i class="fas fa-school"></i> Sekolah Menengah Pertama</span> <strong>SMP Negeri 26 Sarolangun</strong></li>
+                <li><span><i class="fas fa-school"></i> Sekolah Menengah Atas</span> <strong>MA Nurul Falah Padang Jering</strong></li>
+                <li><span><i class="fas fa-graduation-cap"></i> Perguruan Tinggi</span> <strong>D4 Politeknik Jambi</strong></li>
+            </ul>
+        </section>
+
+        <!-- kontak -->
+        <section class="section-card" id="kontak">
+            <h3 class="section-heading"><i class="fas fa-share-alt"></i> Informasi Kontak & Media Sosial</h3>
+            <ul class="custom-list">
+                <li>
+                    <span class="contact-label"><i class="fas fa-envelope"></i> Email</span>
+                    <a href="https://mail.google.com/mail/u/0/#inbox">zahrakhairiyyah99@gmail.com</a>
+                </li>
+                <li>
+                    <span class="contact-label"><i class="fab fa-instagram"></i> Instagram</span>
+                    <a href="https://instagram.com/zahra_r02" target="_blank">@zahra_r02</a>
+                </li>
+                <li>
+                    <span class="contact-label"><i class="fab fa-whatsapp"></i> WhatsApp</span>
+                    <a href="https://wa.me/6282278328186" target="_blank">082278328186</a>
+                </li>
+            </ul>
+        </section>
+
+
+</body>
+</html>
